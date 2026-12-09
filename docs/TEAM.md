@@ -7,8 +7,8 @@ Presentation: **Thursday Dec 10** (final class). Submit code, slides and the dem
 | | Owner | Owns | Presents |
 |---|---|---|---|
 | A | _name_ | App and AI logic: `frontend/`, prompts, the check-and-fix layout loop; end-to-end testing with real resumes; records the demo video | Functionality, how the AI works, demo |
-| B | _name_ | Backend and container: `backend/`, `Dockerfile`, tests; API-key handling, rate limit, access code, logging | Architecture, backend design, security |
-| C | _name_ | Infrastructure and repo: `terraform/`, `scripts/deploy.sh`, `.gitlab-ci.yml`, GCP project, README; collects the slides | DevOps: Docker → Artifact Registry → Terraform → Cloud Run, cost control |
+| B | Xuqi Yan | Backend and container: `backend/`, `Dockerfile`, tests; API-key handling, rate limit, access code, logging | Architecture, backend design, security |
+| C | Xuqi Yan | Infrastructure and repo: `terraform/`, `scripts/deploy.sh`, `.gitlab-ci.yml`, GCP project, README; collects the slides | DevOps: Docker → Artifact Registry → Terraform → Cloud Run, cost control |
 
 ## Interface between frontend and backend
 
