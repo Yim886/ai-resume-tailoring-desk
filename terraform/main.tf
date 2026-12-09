@@ -121,11 +121,13 @@ resource "google_cloud_run_v2_service" "app" {
         value = var.openai_model_quick
       }
 
+      # Only add ACCESS_CODE when one is set. The code itself is sensitive, so the
+      # loop runs on the (non-secret) yes/no answer and the value is read inside.
       dynamic "env" {
-        for_each = var.access_code == "" ? [] : [var.access_code]
+        for_each = nonsensitive(var.access_code != "") ? ["ACCESS_CODE"] : []
         content {
-          name  = "ACCESS_CODE"
-          value = env.value
+          name  = env.value
+          value = var.access_code
         }
       }
 

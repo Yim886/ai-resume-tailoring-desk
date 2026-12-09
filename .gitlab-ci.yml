@@ -13,7 +13,7 @@ backend-tests:
 terraform-validate:
   stage: test
   image:
-    name: hashicorp/terraform:1.9
+    name: hashicorp/terraform:1.17
     entrypoint: [""]
   script:
     - cd terraform
