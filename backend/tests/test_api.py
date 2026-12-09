@@ -48,6 +48,9 @@ def test_frontend_is_served(client):
     res = client.get("/")
     assert res.status_code == 200
     assert "Resume Tailoring Desk" in res.text
+    assert '<script src="runtime.js">' in res.text
+    # Without this rule, panels marked hidden (fallback panel, toast, job tab) show up on screen.
+    assert "[hidden]:not([hidden=until-found i]){display:none!important}" in res.text
     assert client.get("/runtime.js").status_code == 200
 
 
