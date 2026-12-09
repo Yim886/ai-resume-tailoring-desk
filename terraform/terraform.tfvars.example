@@ -1,0 +1,14 @@
+# Copy to terraform.tfvars (git-ignored) and fill in.
+project_id   = "your-gcp-project-id"
+region       = "us-central1"
+llm_provider = "openai" # or "anthropic"
+
+# Models the course key can use (check with: curl https://api.openai.com/v1/models -H "Authorization: Bearer $OPENAI_API_KEY")
+# openai_model       = "gpt-5.5"
+# openai_model_quick = "gpt-5.4-mini"
+
+# Filled in by scripts/deploy.sh, or set by hand for the second apply:
+# image = "us-central1-docker.pkg.dev/your-gcp-project-id/resume-desk-repo/resume-desk:v1"
+
+# Optional: users must enter this code before the AI features work
+# access_code = "pick-a-code"

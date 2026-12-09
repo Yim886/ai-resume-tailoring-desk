@@ -1,0 +1,21 @@
+# secrets - never commit API keys or real tfvars
+.env
+*.env
+!.env.example
+terraform/terraform.tfvars
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/.terraform/
+terraform/.terraform.lock.hcl.bak
+
+# python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# personal resumes used for testing
+*.docx
+*.pdf
+!docs/*.pdf
+terraform/image.auto.tfvars

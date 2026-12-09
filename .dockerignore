@@ -1,0 +1,12 @@
+.git
+.gitlab-ci.yml
+**/__pycache__
+**/.pytest_cache
+**/.venv
+.env
+*.env
+terraform
+scripts
+docs
+backend/tests
+README.md

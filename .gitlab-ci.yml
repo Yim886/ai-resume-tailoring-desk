@@ -1,0 +1,22 @@
+# Runs on every push: backend unit tests + Terraform format/validate.
+# (Deployment is done from a laptop with scripts/deploy.sh, so no cloud credentials live in CI.)
+stages:
+  - test
+
+backend-tests:
+  stage: test
+  image: python:3.12-slim
+  script:
+    - pip install --no-cache-dir -r backend/requirements-dev.txt
+    - cd backend && python -m pytest -q
+
+terraform-validate:
+  stage: test
+  image:
+    name: hashicorp/terraform:1.9
+    entrypoint: [""]
+  script:
+    - cd terraform
+    - terraform fmt -check -recursive
+    - terraform init -backend=false -input=false
+    - terraform validate
