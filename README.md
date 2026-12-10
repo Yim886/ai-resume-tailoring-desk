@@ -4,6 +4,21 @@ An AI app that tailors a Word resume to a specific job description. You upload y
 
 ENG4577 / IEOR4577 AI Tools & Applications, Fall 2026: team project.
 
+## Live Deployment
+
+**Live Demo:** [Resume Tailoring Desk](https://resume-desk-ls5g5s73hq-uc.a.run.app)
+
+- **Hosting:** Google Cloud Run
+- **Infrastructure:** Terraform
+- **Container Build:** Google Cloud Build
+- **Container Registry:** Google Artifact Registry
+- **AI Provider:** OpenAI
+- **Secret Management:** Google Secret Manager
+- **Deployment Status:** Successfully deployed and publicly accessible.
+- **Testing Status:** End-to-end UAT completed. Resume tailoring, Word document download, application tracking, and resume archiving are all functional.
+
+The application is available for live demonstration and course evaluation.
+
 ## Architecture
 
 ```mermaid
@@ -79,6 +94,14 @@ scripts/deploy.sh v1
 Redeploy after a code change: `scripts/deploy.sh v2`. Logs: Cloud Run → resume-desk → Logs. Each request logs one JSON line with the tier, the sizes, the outcome and the duration. Resume text is never logged.
 
 **Clean up after grading:** `cd terraform && terraform destroy`. With scale-to-zero the service costs nothing while idle. The registry, the secret and the model API calls are the only ongoing costs.
+
+### Final Deployment Notes
+
+The final deployment was completed using Google Cloud Shell, Google Cloud Build, and Terraform. Cloud Build was used to build and push the container image to Artifact Registry.
+
+The homepage, configuration API, and all core application features were successfully tested on the deployed Cloud Run service.
+
+Known limitation: the public `/healthz` endpoint currently returns HTTP 404, but this does not affect the tested application features.
 
 ### Optional settings
 
