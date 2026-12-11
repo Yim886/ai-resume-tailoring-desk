@@ -113,6 +113,10 @@ Known limitation: the public `/healthz` endpoint currently returns HTTP 404, but
 | `max_instances` | 2 | Upper bound on Cloud Run instances |
 | `public` | true | Grants `allUsers` the invoker role. If your organization blocks public access, set `false` and open the app with `gcloud run services proxy resume-desk --region us-central1` |
 
+### Full Presentation Recording
+
+https://drive.google.com/file/d/1WymLCrJc_n14XxKme7wImR2IXlnOu3yx/view?usp=drive_link
+
 ## What changed from the original prototype
 
 The first version ran as a page on claude.ai and used that platform's storage, Claude access and job-board connectors. To deploy it ourselves:
