@@ -38,10 +38,6 @@ The application has been successfully deployed and tested. All core application 
 | Product demo video | Brian |
 | Final presentation slides | Yuky and Yimeng |
 | Final presentation video editing | Yimeng |
-- [x] Google Cloud deployment
-- [x] Live application functionality testing
-- [x] README documentation
-- [ ] GitLab CI verification
 - [ ] Product demo video (under 2 minutes)
 - [ ] Final presentation slides (maximum 8 slides)
 - [ ] Final presentation video
