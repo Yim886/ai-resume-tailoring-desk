@@ -32,9 +32,6 @@ The percentages above are based on the second round of UAT. These results repres
 
 - [Live Application](https://resume-desk-ls5g5s73hq-uc.a.run.app)
 - [Product Demo Video](https://drive.google.com/file/d/17Ht6gD8wHdH8xaqlndgNSztbr3AOjco7/view?usp=sharing)
-- [Full Presentation Recording](https://drive.google.com/file/d/1WymLCrJc_n14XxKme7wImR2IXlnOu3yx/view?usp=sharing)
-- [Final Presentation Slides](deliverables/4577_004_Resume_Tailoring_Desk_Final_Slides.pptx)
-- [Team Contributions](docs/TEAM.md)
 
 **Note:** The live application may take 30–60 seconds to load on the first visit. Please use sample or anonymized resumes when exploring the public demonstration.
 
